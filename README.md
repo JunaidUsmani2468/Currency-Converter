@@ -2,6 +2,12 @@
 
 A simple web-based currency converter that fetches real-time exchange rates to convert amounts between different currencies.
 
+## 🚀 Live Demo:
+
+**Click here to check live exchange rates 👉 [Open Currency Converter](https://junaidusmani2468.github.io/Currency-Converter/)**
+
+> ⚠️ **Mobile Users Beware:** This application is designed for **Desktop/PC screens**. The interface might not scale perfectly on mobile devices, so please use a Laptop or PC for the best experience! 💻
+
 ## 📸 Screenshots
 
 ![Currency Converter Screenshot](assets/Currency-Converter-SS.png)
