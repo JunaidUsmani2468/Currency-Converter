@@ -2,6 +2,8 @@
 
 A simple web-based currency converter that fetches real-time exchange rates to convert amounts between different currencies.
 
+## 📸 Screenshots
+
 ![Currency Converter Screenshot](assets/Currency-Converter-SS.png)
 
 ## 🌟 About This Project
@@ -13,7 +15,6 @@ This project is a clean and simple currency converter built to practice core web
 - **Real-Time Rates:** Fetches up-to-date exchange rates from an API.
 - **Currency Selection:** Dropdown menus to select from a wide list of world currencies.
 - **Flags:** Displays country flags for easy currency identification.
-- **Swap Function:** A "swap" button to easily reverse the 'From' and 'To' currencies.
 - **Clean UI:** A simple, card-based, and user-friendly interface.
 
 ## 💻 Technologies Used
