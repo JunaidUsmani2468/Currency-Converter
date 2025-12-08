@@ -1,14 +1,6 @@
-> ### ⚠️ **DISCLAIMER: EDUCATIONAL PROJECT** ⚠️
->
-> **This is a simple web application created for educational purposes and to demonstrate front-end web development skills (HTML, CSS, and JavaScript).**
->
-> - This project is **NOT** intended for any malicious purposes and is safe to review.
-> - It uses a free, public API for currency rates, and no sensitive data is involved.
-> - **A NOTE ON FLAGGING:** I hosted this project, but Google red-flagged it along with my other sites. Because of this, I am **no longer providing a live link**. This project is **not** a malicious site or a brand clone, and I am adding this disclaimer as a precaution to confirm its 100% educational intent.
-
 # Currency Converter Web App
 
-A simple and responsive web-based currency converter that fetches real-time exchange rates to convert amounts between different currencies.
+A simple web-based currency converter that fetches real-time exchange rates to convert amounts between different currencies.
 
 ![Currency Converter Screenshot](assets/Currency-Converter-SS.png)
 
